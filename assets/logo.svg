@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Grinly">
+  <rect x="0" y="0" width="256" height="256" rx="64.0" fill="#0b7a73"/>
+    <rect x="33.0" y="93.0" width="31.0" height="39.0" rx="15.5" fill="#ffffff"/>
+    <rect x="73.0" y="93.0" width="31.0" height="52.0" rx="15.5" fill="#ffffff"/>
+    <rect x="113.0" y="93.0" width="31.0" height="60.0" rx="15.5" fill="#ffffff"/>
+    <rect x="153.0" y="93.0" width="31.0" height="52.0" rx="15.5" fill="#ffffff"/>
+    <rect x="193.0" y="93.0" width="31.0" height="39.0" rx="15.5" fill="#ffffff"/>
+</svg>

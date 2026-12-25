@@ -1,0 +1,5 @@
+# The installers go to the releases, never into Git. The owner's key is never here at all
+*.exe
+*.key
+codes.csv
+mapping-*.txt
